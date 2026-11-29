@@ -53,52 +53,6 @@ I enjoy taking products from initial architecture to production, solving complex
 
 ---
 
-## 🚀 Selected Projects
-
-### 🌍 eVisa Turkey Portal
-**Multilingual Visa Application & Management Platform**
-
-🔗 https://evisaturkeyportal.com
-
-A web application designed to streamline online visa application assistance, document processing, payment workflows, and customer communications.
-
-**My Contributions:**
-- Full-stack development using Next.js, React, and TypeScript
-- Backend APIs and database-driven workflows
-- Stripe payment integration
-- Automated email notifications and scheduled processes
-- Administrative tools and application management
-- Multilingual interfaces and SEO optimization
-
-### 🛂 eVisa Saudi Portal
-**Digital Application & Document Processing Platform**
-
-🔗 https://evisasaudiportal.com
-
-A multilingual platform for visa application assistance, document verification, application workflows, and administrative operations.
-
-**My Contributions:**
-- Frontend and backend architecture
-- Multilingual interfaces and application forms
-- Payment workflow integrations
-- Document validation and application management
-- Administrative interfaces and process automation
-
-### ✈️ Passrota
-**Travel Technology Platform**
-
-🔗 https://passrota.com
-
-A travel technology platform bringing together digital travel services and third-party integrations.
-
-**Focus Areas:**
-- Web application development
-- Travel service integrations
-- API-driven architecture
-- Digital commerce and automation
-
----
-
 ## 🤖 AI-Assisted Development
 
 I use AI-assisted development tools as part of my software engineering workflow.
